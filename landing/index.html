@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PetLife — заботься о питомце с умом</title>
+  <meta name="description" content="PetLife — AI-экосистема для владельцев собак и кошек: безопасные прогулки, здоровье, питание и помощь приютам в одном месте.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232C5F8D'/%3E%3Ctext y='46' x='10' font-size='36'%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="PetLife, наверх">
+        <span class="logo-mark" aria-hidden="true">🐾</span>
+        PetLife
+      </a>
+      <nav class="nav" id="nav" aria-label="Разделы страницы">
+        <a href="#features">Возможности</a>
+        <a href="#how">Как это работает</a>
+        <a href="#mission">Миссия</a>
+        <a href="#try">Попробовать</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="#try">Попробовать бесплатно</a>
+        <button class="btn btn-ghost burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot"></span> AI-экосистема для собак и кошек</span>
+          <h1>Заботься о питомце <span class="accent">с умом</span></h1>
+          <p class="hero-sub">PetLife объединяет погоду, здоровье и заботу о вашем питомце в одном месте. Персональные рекомендации учитывают город, породу и возраст — без пяти разных приложений.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="#try">🐾 Попробовать бесплатно</a>
+            <a class="btn btn-ghost btn-lg" href="#features">Узнать больше</a>
+          </div>
+          <div class="hero-trust">
+            <div><b>42</b> функции в продукте</div>
+            <div><b>5%</b> Premium — план для приютов</div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="pet-stage">
+            <div class="big-emoji">🐕</div>
+            <div class="big-emoji second">🐈</div>
+            <div class="float-chip chip-1">🔥 <span>Асфальт <b>+52 °C</b></span></div>
+            <div class="float-chip chip-2">🌬 <span>Воздух <b>хороший</b></span></div>
+            <div class="float-chip chip-3">📷 <span>ИИ смотрит фото</span></div>
+            <div class="float-chip chip-4">💊 <span>Прививка через <b>27 дней</b></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Возможности</span>
+          <h2>Что умеет PetLife</h2>
+          <p>Одно место для ежедневных решений: когда гулять, стоит ли беспокоиться из-за симптома и чем кормить.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="feature-card reveal" data-delay="1">
+            <div class="feature-ico">🌤</div>
+            <h3>Прогулка и погода</h3>
+            <p>Безопасное время для прогулки с учётом температуры асфальта, качества воздуха и породы питомца.</p>
+            <div class="feature-tags">
+              <span class="badge badge-info">Асфальт</span>
+              <span class="badge badge-ok">Порода</span>
+              <span class="badge badge-warn">Лучший час</span>
+            </div>
+            <a class="btn btn-soft" href="#try">Попробовать</a>
+          </article>
+          <article class="feature-card green reveal" data-delay="2">
+            <div class="feature-ico">🩺</div>
+            <h3>Здоровье и симптомы</h3>
+            <p>Загрузите фото — ИИ проанализирует и подскажет, что делать: наблюдать или идти к ветеринару.</p>
+            <div class="feature-tags">
+              <span class="badge badge-info">Фото</span>
+              <span class="badge badge-ok">Дневник</span>
+              <span class="badge badge-violet">Подсказка</span>
+            </div>
+            <a class="btn btn-soft" href="#try">Попробовать</a>
+          </article>
+          <article class="feature-card orange reveal" data-delay="3">
+            <div class="feature-ico">❤️</div>
+            <h3>Социальная миссия</h3>
+            <p>После запуска 5% от Premium планируется направлять в приюты. Сейчас помощи через проект ещё не было.</p>
+            <div class="feature-tags">
+              <span class="badge badge-ok">5% в приюты</span>
+              <span class="badge badge-warn">Шефство</span>
+            </div>
+            <a class="btn btn-soft" href="#mission">Узнать больше</a>
+          </article>
+        </div>
+
+        <div class="more reveal">
+          <p class="more-title">И ещё в одной экосистеме</p>
+          <div class="chips">
+            <span>🍽 Порции корма</span>
+            <span>🎓 Дрессировка</span>
+            <span>📈 Трекеры</span>
+            <span>🗺 Карта района</span>
+            <span>💬 Форум владельцев</span>
+            <span>🛒 Маркетплейс</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="band">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Как это работает</span>
+          <h2>Три шага до персональной заботы</h2>
+        </div>
+        <div class="steps">
+          <article class="step reveal" data-delay="1">
+            <div class="step-num">1️⃣</div>
+            <h3>Добавьте питомца</h3>
+            <p>Укажите породу, возраст, город.</p>
+          </article>
+          <div class="step-arrow reveal" data-delay="1" aria-hidden="true">➜</div>
+          <article class="step reveal" data-delay="2">
+            <div class="step-num">2️⃣</div>
+            <h3>Получите рекомендации</h3>
+            <p>Погода, прогулки, здоровье — всё персонализировано.</p>
+          </article>
+          <div class="step-arrow reveal" data-delay="2" aria-hidden="true">➜</div>
+          <article class="step reveal" data-delay="3">
+            <div class="step-num">3️⃣</div>
+            <h3>Следите за здоровьем</h3>
+            <p>Загружайте фото, ведите дневник, получайте советы.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="try" class="demo-wrap">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Попробуйте прямо сейчас</span>
+          <h2>Два сценария без регистрации</h2>
+          <p>Проверка безопасной прогулки и разбор фото. Работает прямо на этой странице.</p>
+        </div>
+        <div class="demo-grid">
+          <article class="demo-panel reveal">
+            <div class="demo-panel-head">
+              <h3>🌤 Проверьте прогулку</h3>
+              <p>Город и порода — температура асфальта и рекомендация</p>
+            </div>
+            <div class="demo-panel-body">
+              <div class="form-grid">
+                <label class="field">
+                  <span class="field-label">Ваш город</span>
+                  <input class="input" id="cityInput" type="text" placeholder="Например, Москва" autocomplete="off">
+                </label>
+                <label class="field">
+                  <span class="field-label">Порода питомца</span>
+                  <select class="input" id="petTypeSelect">
+                    <option value="small">Собака (мелкая)</option>
+                    <option value="medium" selected>Собака (средняя)</option>
+                    <option value="large">Собака (крупная)</option>
+                    <option value="cat">Кошка</option>
+                  </select>
+                </label>
+              </div>
+              <button class="btn btn-primary btn-block" id="checkWeatherBtn" type="button">🔍 Проверить погоду</button>
+              <div class="quick-cities" id="quickCities">
+                <button type="button" data-city="Москва">Москва</button>
+                <button type="button" data-city="Санкт-Петербург">Санкт-Петербург</button>
+                <button type="button" data-city="Казань">Казань</button>
+                <button type="button" data-city="Новосибирск">Новосибирск</button>
+              </div>
+              <div id="weatherResult" class="mt-3" aria-live="polite"></div>
+            </div>
+            <div class="demo-panel-foot muted tiny">Погода: Open-Meteo, ключ не нужен. Асфальт считается по формуле проекта.</div>
+          </article>
+
+          <article class="demo-panel reveal" data-delay="1">
+            <div class="demo-panel-head">
+              <h3>🩺 Проверьте здоровье</h3>
+              <p>Загрузите фото питомца. Подсказка по кадру — не диагноз врача.</p>
+            </div>
+            <div class="demo-panel-body">
+              <div class="drop-zone" id="photoDrop" tabindex="0" role="button" aria-label="Выбрать фото питомца">
+                <span class="dz-ico">📷</span>
+                <b>Нажмите или перетащите фото</b>
+                <div class="muted small">JPG, PNG, WebP · до 5 МБ</div>
+                <input type="file" id="photoInput" accept="image/*" hidden>
+              </div>
+              <div class="sample-row">
+                <button class="btn btn-ghost btn-sm" type="button" data-sample="skin">Демо: кожа</button>
+                <button class="btn btn-ghost btn-sm" type="button" data-sample="eyes">Демо: глаза</button>
+                <button class="btn btn-ghost btn-sm" type="button" data-sample="teeth">Демо: зубы</button>
+              </div>
+              <div id="photoPreviewWrap" class="mt-2 hidden"></div>
+              <button class="btn btn-green btn-block mt-2" id="analyzeBtn" type="button" disabled>🤖 Анализировать</button>
+              <div id="aiResult" class="mt-3" aria-live="polite"></div>
+            </div>
+            <div class="demo-panel-foot muted tiny">Разбор идёт в браузере по яркости и цвету кадра. Это учебное демо, не замена ветеринару.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="mission" class="mission">
+      <div class="container">
+        <div class="section-head left reveal">
+          <span class="section-kicker light">Социальная миссия</span>
+          <h2>Мы не просто приложение</h2>
+          <p class="lead">PetLife задуман с социальной миссией. После запуска 5% от Premium планируется направлять в приюты. Сейчас это учебное демо, и помощи животным через проект ещё не было.</p>
+        </div>
+        <div class="counter-box reveal">
+          <div class="counter-label">Помощь ещё не началась</div>
+          <p class="counter-note">Отдельного счёта «питомцы получили помощь» нет. Такая цифра появится только когда продукт реально начнёт перечислять деньги приютам.</p>
+        </div>
+        <div class="mission-bars">
+          <article class="mission-item reveal" data-delay="1">
+            <div class="mi-ico">🏠</div>
+            <div class="mi-num">5%</div>
+            <h3>Поддержка приютов</h3>
+            <p>5% от каждого Premium-платежа.</p>
+          </article>
+          <article class="mission-item reveal" data-delay="2">
+            <div class="mi-ico">🐕</div>
+            <div class="mi-num">Шефство</div>
+            <h3>Виртуальное усыновление</h3>
+            <p>Помогайте питомцу из приюта.</p>
+          </article>
+          <article class="mission-item reveal" data-delay="3">
+            <div class="mi-ico">📢</div>
+            <div class="mi-num">Гиды</div>
+            <h3>Просвещение</h3>
+            <p>Учим ответственному владению.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="form" class="band">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Ранний доступ</span>
+          <h2>Получите ранний доступ</h2>
+          <p>Оставьте email — сообщим о запуске и дадим бесплатный Premium на месяц.</p>
+        </div>
+        <div class="form-card reveal" id="leadCard">
+          <form id="leadForm" novalidate>
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label">Имя *</span>
+                <input class="input" id="leadName" type="text" placeholder="Как вас зовут" autocomplete="name" required>
+                <span class="field-error hidden" id="leadNameError">Введите имя (минимум 2 символа)</span>
+              </label>
+              <label class="field">
+                <span class="field-label">Email *</span>
+                <input class="input" id="leadEmail" type="email" placeholder="you@example.com" autocomplete="email" required>
+                <span class="field-error hidden" id="leadEmailError">Введите корректный email</span>
+              </label>
+            </div>
+            <label class="field">
+              <span class="field-label">Порода питомца</span>
+              <input class="input" id="leadBreed" type="text" placeholder="Корги, мейн-кун, метис…">
+            </label>
+            <button class="btn btn-primary btn-lg btn-block" type="submit">🐾 Получить доступ</button>
+            <p class="muted tiny center mt-2">Заявка сохранится в этом браузере. На GitHub Pages отдельного сервера для писем нет.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><span class="logo-mark" aria-hidden="true">🐾</span> PetLife</div>
+          <p>AI-экосистема для владельцев питомцев. Студенческий проект, демонстрационная страница.</p>
+        </div>
+        <div>
+          <h4>На странице</h4>
+          <ul class="footer-list">
+            <li><a href="#features">Возможности</a></li>
+            <li><a href="#how">Как это работает</a></li>
+            <li><a href="#try">Попробовать</a></li>
+            <li><a href="#mission">Миссия</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Документы</h4>
+          <ul class="footer-list">
+            <li><button type="button" class="linkish" data-modal="privacy">Политика конфиденциальности</button></li>
+            <li><button type="button" class="linkish" data-modal="contacts">Контакты</button></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Соцсети</h4>
+          <div class="socials">
+            <button type="button" data-social="Telegram" aria-label="Telegram">✈️</button>
+            <button type="button" data-social="ВКонтакте" aria-label="ВКонтакте">💬</button>
+            <button type="button" data-social="YouTube" aria-label="YouTube">▶</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 PetLife. Все права защищены.</span>
+        <span>Лендинг для GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-wrap hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-back" data-close></div>
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modalTitle">PetLife</h3>
+        <button class="modal-x" type="button" data-close aria-label="Закрыть">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+  <div class="toast-host" id="toasts" aria-live="polite"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
